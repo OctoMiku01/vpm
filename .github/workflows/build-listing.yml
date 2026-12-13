@@ -1,10 +1,13 @@
 name: Build Repo Listing
 
-on: 
+on:
   workflow_dispatch:
   push:
     branches: main
-    paths: source.json
+    paths: [source.json, 'Website/**']
+  # Picks up new releases of the listed repos even when nothing here changes.
+  schedule:
+    - cron: '23 */6 * * *'
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:

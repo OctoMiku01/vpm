@@ -1,28 +1,17 @@
 {
-    "name":"Example Listing",
-    "id":"com.vrchat.example-listing",
-    "url":"https://vrchat-community.github.io/template-package-listing/index.json",
-    "author":{
-        "email":"developer@vrchat.com",
-        "name":"VRChat",
-        "url":"https://hello.vrchat.com"
+    "name": "OctoMiku01's VRChat Tools",
+    "id": "de.mikubeam.vpm",
+    "url": "https://vpm.mikubeam.de/index.json",
+    "author": {
+        "name": "OctoMiku01",
+        "url": "https://mikubeam.de"
     },
-    "description":"Example listing of VRChat packages",
-    "infoLink":{
-        "url":"http://github.com/vrchat-community/template-package-listing",
-        "text":"View on GitHub"
+    "description": "Listing for all VRChat tools by OctoMiku01.",
+    "infoLink": {
+        "url": "https://github.com/OctoMiku01/vpm",
+        "text": "View on GitHub"
     },
-    "bannerUrl":"banner.png",
-    "githubRepos":[
-        "vrchat-community/clientsim"
-    ],
-    "packages":[
-        {
-            "name":"com.vrchat.udonsharp",
-            "releases":[
-                "https://github.com/vrchat-community/UdonSharp/releases/download/1.1.7/com.vrchat.UdonSharp.zip",
-                "https://github.com/vrchat-community/UdonSharp/releases/download/1.1.6/com.vrchat.UdonSharp-1.1.6.zip"
-            ]
-        }
+    "githubRepos": [
+        "OctoMiku01/ProTV-YouTube-Playlist-Sync"
     ]
 }
