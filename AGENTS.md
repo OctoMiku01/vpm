@@ -35,6 +35,7 @@ Zentrale Paketliste für den VRChat Creator Companion (VCC), die alle VRChat-/Un
 
 ## Wichtige Konventionen & Besonderheiten
 
+- **`AGENTS.md` immer mitpflegen:** Sie ist die geräteübergreifende Erinnerung für dieses Projekt. Bei jeder Änderung an Architektur, Befehlen, Versionen, Branches, Entscheidungen oder Stolperfallen im selben Commit aktualisieren und Veraltetes ersetzen statt nur anzuhängen; keine Secrets oder privaten Daten eintragen. Gepusht wird nur nach Freigabe des Nutzers.
 - **Zentrale Liste statt Einzellisten**: Neue VRChat-Tools werden immer hier eingetragen – keine eigene GitHub-Pages-VPM-Liste in einzelnen Tool-Repos anlegen.
 - **Neues Tool hinzufügen**:
   1. Das Tool-Repo muss als VCC-kompatibles VPM-Paket (`de.mikubeam.<tool-name>`) aufgebaut sein und an jedem GitHub-Release sowohl das Paket-`.zip` als auch `package.json` anhängen (Vorlage: `OctoMiku01/ProTV-YouTube-Playlist-Sync`).
